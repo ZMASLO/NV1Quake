@@ -1,3 +1,27 @@
+> ## This fork: nv1Quake running on a real NV1
+>
+> This is a fork of [MissImprobable/NV1Quake](https://github.com/MissImprobable/NV1Quake) by
+> Abigail / Abnormality Software. Her original README follows below the line.
+>
+> In this fork the Windows 95/98 build **runs on a real NVIDIA NV1**: Windows 98 SE,
+> Pentium 200 MMX, Diamond Edge 3D with 1 MB, about 13 FPS on map `start`. The changes are
+> offered upstream in [MissImprobable/NV1Quake#1](https://github.com/MissImprobable/NV1Quake/pull/1)
+> and live on the [`win98-hardware`](https://github.com/ZMASLO/NV1Quake/tree/win98-hardware) branch.
+>
+> **[Download the Win95/98 build](https://github.com/ZMASLO/NV1Quake/releases/tag/v0.12-nv1hw.1)**.
+> To run it, copy `PAK0.PAK` and `PAK1.PAK` from your own Quake into `id1` and start
+> `START_NO_SOUND.BAT`. Game data is not included.
+>
+> | Textures | Every patch the chip draws (F8) | Patch edges (F8 again) |
+> |---|---|---|
+> | ![textures](screenshots/nv1-textures.png) | ![quads](screenshots/nv1-quads.png) | ![edges](screenshots/nv1-patch-edges.png) |
+>
+> Screenshots from the real card. The NV1 draws quadratic patches, not triangles. Where a
+> polygon has an odd number of corners, its last patch has two corners on the same point,
+> so it looks like a triangle, but the chip still gets a quad.
+
+---
+
 # nv1Quake
 
 **Quake on the NVIDIA NV1.**
